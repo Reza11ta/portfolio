@@ -6,7 +6,6 @@ const translations = {
     skip: "پرش به محتوای اصلی",
 
     nav: {
-      logoAria: "رضا توکلی — صفحه اصلی",
       aria: "ناوبری اصلی",
       about: "درباره من",
       skills: "مهارت‌ها",
@@ -16,8 +15,7 @@ const translations = {
       contact: "تماس",
       themeAria: "تغییر حالت روشن و تاریک",
       menuAria: "باز و بسته کردن منو",
-      languageToEnglish: "تغییر زبان به انگلیسی",
-      languageToPersian: "تغییر زبان به فارسی",
+      language: "انتخاب زبان",
     },
 
     hero: {
@@ -151,8 +149,7 @@ const translations = {
     projects: {
       kicker: "// projects",
       title: "چی ساختم؟",
-      sub: "چند نمونه از محصول‌ها و وب‌سایت‌هایی که در طراحی، توسعه یا راه‌اندازی‌شان نقش داشته‌ام؛ لینک هرکدام را می‌توانی ببینی.",
-      featuredFlag: "ویژه",
+      sub: "چند نمونه از محصول‌ها و وب‌سایت‌هایی که در طراحی، توسعه یا راه‌اندازی‌شان نقش داشته‌ام.",
       view: "مشاهده پروژه",
       opensNew: "(در تب جدید باز می‌شود)",
       groupA: "طراحی و توسعه کامل (از 0 تا 100، به‌همراه هاستینگ و دیپلوی)",
@@ -172,11 +169,12 @@ const translations = {
           title: "MZ Clinic",
           desc: "سایت معرفی و خدماتی یه کلینیک خودرو (مکانیکی) در اصفهان؛ خدمات، تعرفه‌ها و راه‌های ارتباطی، سبک و سریع.",
           tags: "PHP",
+          status: "سایت دیگه در دسترس نیست",
         },
         sepahantak: {
           title: "Sepahan Tak",
           desc: "فروشگاه آنلاین نبات و محصولات زعفرانی اصفهان؛ معرفی محصولات و فراهم‌کردن راهی ساده برای ثبت سفارش.",
-          tags: "PHP",
+          tags: "HTML · CSS · JavaScript · PHP",
         },
         elham: {
           title: "Elham Davari Hair",
@@ -227,9 +225,7 @@ const translations = {
       instagramSub: "@eareza11",
       jambrs: "سایت جامبرس",
       jambrsSub: "jambrs.ir",
-      jambrsIg: "اینستاگرام جامبرس",
-      jambrsIgSub: "@jambrs.ir",
-      githubAria: "گیت‌هاب رضا توکلی",
+      github: "گیت‌هاب",
       cta: "ایده‌ای برای ساختن یا بهترکردن یک محصول داری؟ برام بنویس تا درباره‌اش گپ بزنیم.",
     },
 
@@ -243,7 +239,6 @@ const translations = {
     pageTitle: "Reza Tavakoli | Portfolio",
     skip: "Skip to main content",
     nav: {
-      logoAria: "Reza Tavakoli — Home",
       aria: "Main navigation",
       about: "About",
       skills: "Skills",
@@ -253,8 +248,7 @@ const translations = {
       contact: "Contact",
       themeAria: "Toggle light and dark theme",
       menuAria: "Open or close the menu",
-      languageToEnglish: "Switch language to English",
-      languageToPersian: "تغییر زبان به فارسی",
+      language: "Choose language",
     },
     hero: {
       kicker: "// full-stack dev · security · mentor",
@@ -382,12 +376,10 @@ const translations = {
     projects: {
       kicker: "// projects",
       title: "What have I built?",
-      sub: "A few products and websites I helped design, develop, or launch. Take a look at any of them.",
-      featuredFlag: "Featured",
+      sub: "A few products and websites I helped design, develop, or launch.",
       view: "View project",
       opensNew: "(opens in a new tab)",
-      groupA:
-        "End-to-end design & development (including hosting and deployment)",
+      groupA: "Full Design & Development (including hosting and deployment)",
       groupB: "Backend development + hosting and deployment",
       items: {
         persianmenu: {
@@ -404,11 +396,12 @@ const translations = {
           title: "MZ Clinic",
           desc: "A website for an auto repair clinic in Isfahan, with a quick overview of services, pricing, and ways to get in touch.",
           tags: "PHP",
+          status: "Site no longer available",
         },
         sepahantak: {
           title: "Sepahan Tak",
           desc: "An online shop for Isfahan rock candy and saffron products, showcasing the products and making it easy to place an order.",
-          tags: "PHP",
+          tags: "HTML · CSS · JavaScript · PHP",
         },
         elham: {
           title: "Elham Davari Hair",
@@ -457,9 +450,7 @@ const translations = {
       instagramSub: "@eareza11",
       jambrs: "Jambrs website",
       jambrsSub: "jambrs.ir",
-      jambrsIg: "Jambrs on Instagram",
-      jambrsIgSub: "@jambrs.ir",
-      githubAria: "Reza Tavakoli on GitHub",
+      github: "GitHub",
       cta: "Have an idea for building or improving a product? Drop me a message and let’s chat about it.",
     },
     footer: {
@@ -468,10 +459,238 @@ const translations = {
       topAria: "Back to top",
     },
   },
+  de: {
+    pageTitle: "Reza Tavakoli | Portfolio",
+    skip: "Zum Hauptinhalt springen",
+    nav: {
+      aria: "Hauptnavigation",
+      about: "Über mich",
+      skills: "Skills",
+      experience: "Werdegang",
+      projects: "Projekte",
+      teaching: "Unterricht",
+      contact: "Kontakt",
+      themeAria: "Zwischen hellem und dunklem Design wechseln",
+      menuAria: "Menü öffnen oder schließen",
+      language: "Sprache wählen",
+    },
+    hero: {
+      kicker: "// full-stack · it-sicherheit · mentoring",
+      name: "Reza Tavakoli",
+      role: "Full-Stack-Entwickler mit einem Faible für IT-Sicherheit und Mentor für Entwicklerteams",
+      intro:
+        "Ich bin 19, studiere Computertechnik an der Payame-Noor-Universität in Isfahan (und bin nicht gerade der fleißigste Student!) und habe Jambrs gegründet. Die meiste Zeit tüftle ich an Produkten, löse Probleme und helfe Teams, sich weiterzuentwickeln.",
+      ctaProjects: "Schau, was ich gebaut habe",
+      ctaContact: "Lass uns reden",
+      imgAlt: "Porträt von Reza Tavakoli",
+      badge1: "PHP",
+      badge2: "IT-Sicherheit",
+      badge3: "Mentor",
+      termAria: "Kurze Vorstellung im Terminal",
+      termTitle: "reza@jambrs — zsh",
+      t1: "$ whoami",
+      t2: "reza — Full-Stack-Dev & Mentor",
+      t3: "$ cat stack.txt",
+      t4: "php · laravel · js · security",
+      t5: "$ status",
+      t6: "offen für neue Ideen_",
+    },
+    counters: {
+      aria: "Auf einen Blick",
+      projects: "erfolgreiche Projekte",
+      years: "Jahre Programmierpraxis",
+      team: "Leute im Team",
+      teaching: "Unterrichtsfächer",
+    },
+    about: {
+      kicker: "// über mich",
+      title: "Wer steckt hinter dem Code?",
+      p1: "Ich bin Reza, studiere Computertechnik und mache gern aus Ideen etwas, das man tatsächlich benutzen kann. Am meisten habe ich bei echten Projekten gelernt, und auch heute nehme ich aus jedem Projekt etwas Neues mit.",
+      p2: "Bei Jambrs (Rayan Tadbir Naghsh Jahan), das ich gegründet habe und heute leite, sind wir über 15 Leute. Wir begleiten unsere Produkte von der ersten Idee bis zum Start und kümmern uns danach weiter um den Support.",
+      p3: "Mir sind sauberer Code, klare Absprachen und ein Team wichtig, das gemeinsam besser wird. Eine neue technische Herausforderung? Da sage ich meistens einfach „Los geht’s!“",
+      jambrsLink: "Zur Website von Jambrs",
+      factsTitle: "spec.json",
+      facts: [
+        "alter ....... 19",
+        "stadt ....... Isfahan",
+        "rolle ....... Gründer @ Jambrs",
+        "fokus ....... Full-Stack / IT-Sicherheit",
+      ],
+    },
+    skills: {
+      kicker: "// skills",
+      title: "Womit arbeite ich so?",
+      sub: "Das sind die Tools und Themen, mit denen ich in meinen Projekten zu tun habe. Die Prozentwerte sind meine grobe Einschätzung, wo ich gerade stehe.",
+      listAria: "Skills in dieser Kategorie",
+      catsAria: "Skill-Kategorien",
+      cats: {
+        frontend: "Frontend",
+        backend: "Backend",
+        infra: "Sicherheit & Infrastruktur",
+        soft: "Teamleitung & Soft Skills",
+      },
+      max: "MAX",
+      items: {
+        html: { name: "HTML5", desc: "" },
+        css: { name: "CSS3", desc: "" },
+        js: { name: "JavaScript", desc: "" },
+        bootstrap: { name: "Bootstrap", desc: "" },
+        tailwind: { name: "Tailwind CSS", desc: "" },
+        react: { name: "React.js", desc: "" },
+        pwa: { name: "PWA", desc: "" },
+        twa: { name: "TWA", desc: "" },
+        php: { name: "PHP", desc: "" },
+        laravel: { name: "Laravel", desc: "" },
+        sql: { name: "SQL / MySQL", desc: "" },
+        cyber: {
+          name: "IT-Sicherheit & Pentests",
+          desc: "Ich finde Schwachstellen, mache Pentests und sichere Web-Apps ab.",
+        },
+        hosting: {
+          name: "Hosting & Deployment",
+          desc: "Vom Einrichten des Servers bis zum laufenden Betrieb mit Deployment, Domains, SSL und Monitoring.",
+        },
+        mentorBe: { name: "Backend-Mentoring", desc: "" },
+        mentorFe: { name: "Frontend-Mentoring", desc: "" },
+        lead: { name: "Technische Leitung", desc: "" },
+        seo: { name: "SEO & Content", desc: "" },
+        uiux: { name: "UI- & UX-Design", desc: "" },
+        english: { name: "Englisch", desc: "" },
+      },
+    },
+    experience: {
+      kicker: "// bisher",
+      title: "Mein Weg, Zeile für Zeile",
+      sub: "Ein paar Stationen auf meinem Weg von den ersten Zeilen Code bis zur Produktentwicklung und Teamleitung.",
+      items: {
+        e1: {
+          date: "Vor September 2024",
+          title: "Wie alles anfing",
+          org: "Im Selbststudium",
+          bullets: [
+            "Mich intensiv ins Programmieren eingearbeitet",
+            "Jeden Tag geübt und an eigenen Projekten ausprobiert, was ich gelernt habe",
+            "Projekte auseinandergenommen und neu aufgebaut, bis es Klick gemacht hat",
+          ],
+        },
+        e2: {
+          date: "September 2024 bis September 2025",
+          title: "Backend-Entwickler",
+          org: "RezaliTech",
+          bullets: [
+            "Das Backend für echte Projekte entwickelt",
+            "Bei einigen Projekten die technische Leitung übernommen",
+            "Teammitglieder als Backend-Mentor begleitet",
+          ],
+        },
+        e3: {
+          date: "Seit Juli 2026",
+          title: "Gründer und Geschäftsführer",
+          org: "Jambrs — Rayan Tadbir Naghsh Jahan",
+          link: "https://jambrs.ir",
+          linkLabel: "jambrs.ir",
+          bullets: [
+            "Frontend und Backend für unsere Projekte entwickelt",
+            "Technische Leitung für ein Team aus über 15 Leuten",
+            "Teammitglieder im Frontend und Backend betreut",
+          ],
+        },
+      },
+    },
+    projects: {
+      kicker: "// projekte",
+      title: "Was habe ich gebaut?",
+      sub: "Ein paar Produkte und Websites, die ich mitgestaltet, entwickelt oder an den Start gebracht habe.",
+      view: "Projekt ansehen",
+      opensNew: "(öffnet sich in einem neuen Tab)",
+      groupA: "Design und Entwicklung von A bis Z (mit Hosting und Deployment)",
+      groupB: "Backend-Entwicklung, Hosting und Deployment",
+      items: {
+        persianmenu: {
+          title: "PersianMenu",
+          desc: "Ein SaaS-Angebot für Cafés, Restaurants und Teehäuser. Mit einem günstigen Tarif erstellst du eine digitale Speisekarte mit QR-Code und nimmst Bestellungen online an. Design, Code und Hosting habe ich von Anfang bis Ende selbst übernommen.",
+          tags: "HTML · CSS · JavaScript · PHP",
+        },
+        jambrs: {
+          title: "Jambrs",
+          desc: "Auf unserer Firmenwebsite lernst du das Team kennen und siehst, was wir anbieten und welche Projekte wir gemeinsam umgesetzt haben.",
+          tags: "HTML · CSS · JavaScript · PHP",
+        },
+        mzclinic: {
+          title: "MZ Clinic",
+          desc: "Eine schlanke, schnelle Website für eine Kfz-Werkstatt in Isfahan mit Leistungen, Preisen und Kontaktinfos.",
+          tags: "PHP",
+          status: "Website nicht mehr erreichbar",
+        },
+        sepahantak: {
+          title: "Sepahan Tak",
+          desc: "Ein Onlineshop für Kandiszucker und Safranprodukte aus Isfahan. Du kannst dir das Sortiment ansehen und direkt bestellen.",
+          tags: "HTML · CSS · JavaScript · PHP",
+        },
+        elham: {
+          title: "Elham Davari Hair",
+          desc: "Auf der Website des Haarsalons in Isfahan findest du Infos zu den Leistungen und Beispiele für die Arbeit im Salon. Kontakt aufnehmen geht direkt über die Seite.",
+          tags: "PHP",
+        },
+        sarayoga: {
+          title: "Sara Yoga",
+          desc: "Eine schlanke, schnelle Website für Sara Yoga mit Infos zu Kursen und Angeboten. Das Design stammt von mir, gebaut habe ich die Seite mit HTML, CSS und JavaScript.",
+          tags: "HTML · CSS · JavaScript",
+        },
+      },
+    },
+    teaching: {
+      kicker: "// unterricht",
+      title: "Unterrichten und gemeinsam lernen",
+      sub: "Neben der Softwareentwicklung gebe ich Kurse. Mit Übungen und echten Projekten kommen meine Schüler Schritt für Schritt weiter.",
+      cards: {
+        t1: {
+          title: "Englisch",
+          meta: "Über 1,5 Jahre Unterricht",
+          desc: "Ich gebe Jugendlichen und jungen Erwachsenen Englischunterricht, von den ersten Grundlagen bis zum freien Sprechen.",
+        },
+        t2: {
+          title: "Backend mit PHP und MySQL",
+          meta: "Über ein Jahr Unterricht",
+          desc: "In meinen Backend-Kursen lernst du PHP und den Aufbau einer Datenbank. Danach baust du eine API und setzt ein eigenes Projekt um.",
+        },
+        t3: {
+          title: "Frontend mit HTML, CSS und JavaScript",
+          meta: "Über ein Jahr Unterricht",
+          desc: "Ich vermittle die Grundlagen fürs Frontend. Zu jedem Thema gibt’s eine praktische Übung, bei der eine funktionierende Oberfläche entsteht.",
+        },
+      },
+      note: "Bei Jambrs helfe ich dem Team als Mentor dabei, sich Schritt für Schritt in Frontend und Backend einzuarbeiten.",
+    },
+    contact: {
+      kicker: "// kontakt",
+      title: "Lass uns reden",
+      sub: "Du willst zusammenarbeiten, hast eine Frage oder möchtest einfach über Technik quatschen? Schreib mir, ich freu mich!",
+      email: "E-Mail",
+      emailSub: "reza1110ta@gmail.com",
+      telegram: "Telegram",
+      telegramSub: "@eareza11",
+      instagram: "Instagram",
+      instagramSub: "@eareza11",
+      jambrs: "Website von Jambrs",
+      jambrsSub: "jambrs.ir",
+      github: "GitHub",
+      cta: "Hast du eine Idee für ein neues Produkt oder dafür, wie man eins besser machen könnte? Schreib mir, dann reden wir drüber.",
+    },
+    footer: {
+      creditBefore: "Gebaut mit",
+      creditAfter: "von Reza Tavakoli",
+      topAria: "Nach oben springen",
+    },
+  },
 };
 
 let currentLang = "fa";
+const langPicker = document.getElementById("langPicker");
 const langBtn = document.getElementById("langBtn");
+const langCode = document.getElementById("langCode");
+const langOptions = document.getElementById("langOptions");
+const langChoices = langOptions.querySelectorAll("button");
 
 function t(key) {
   const val = key
@@ -492,10 +711,9 @@ function normalizeDigits() {
 }
 
 function setLanguage(lang) {
-  if (!translations[lang]) return;
-  currentLang = lang;
-  document.documentElement.lang = lang;
-  document.documentElement.dir = lang === "fa" ? "rtl" : "ltr";
+  currentLang = Object.hasOwn(translations, lang) ? lang : "fa";
+  document.documentElement.lang = currentLang;
+  document.documentElement.dir = currentLang === "fa" ? "rtl" : "ltr";
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const val = t(el.getAttribute("data-i18n"));
@@ -514,22 +732,73 @@ function setLanguage(lang) {
       });
   });
 
-  renderSkills(); 
+  renderSkills();
   document.title = t("pageTitle");
-  if (langBtn) {
-    const nextLang = lang === "fa" ? "en" : "fa";
-    langBtn.textContent = nextLang === "en" ? "EN" : "فا";
-    langBtn.setAttribute(
-      "aria-label",
-      t(nextLang === "en" ? "nav.languageToEnglish" : "nav.languageToPersian"),
-    );
-    langBtn.setAttribute(
-      "title",
-      t(nextLang === "en" ? "nav.languageToEnglish" : "nav.languageToPersian"),
-    );
-  }
+  langChoices.forEach((choice) => {
+    if (choice.lang === currentLang) {
+      choice.setAttribute("aria-current", "true");
+      langCode.textContent = choice.dataset.code;
+      langBtn.setAttribute(
+        "aria-label",
+        t("nav.language") + " (" + choice.textContent.trim() + ")",
+      );
+    } else {
+      choice.removeAttribute("aria-current");
+    }
+  });
   normalizeDigits();
   refreshIcons();
+}
+
+function initLanguage() {
+  let savedLang = "fa";
+  try {
+    savedLang = localStorage.getItem("rt-lang") || "fa";
+  } catch (e) {
+  }
+  setLanguage(savedLang);
+
+  const setOpen = (open) => {
+    langOptions.hidden = !open;
+    langBtn.setAttribute("aria-expanded", String(open));
+  };
+
+  langBtn.addEventListener("click", () => {
+    const open = langOptions.hidden;
+    if (open) closeMenu();
+    setOpen(open);
+  });
+  langChoices.forEach((choice) => {
+    choice.addEventListener("click", () => {
+      if (choice.lang !== currentLang) {
+        setLanguage(choice.lang);
+        initSkillRings();
+      }
+      try {
+        localStorage.setItem("rt-lang", currentLang);
+      } catch (e) {
+      }
+      setOpen(false);
+      langBtn.focus({ preventScroll: true });
+    });
+  });
+  langPicker.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && !langOptions.hidden) {
+      event.preventDefault();
+      setOpen(false);
+      langBtn.focus({ preventScroll: true });
+    }
+  });
+  langPicker.addEventListener("focusout", (event) => {
+    if (event.relatedTarget && !langPicker.contains(event.relatedTarget)) {
+      setOpen(false);
+    }
+  });
+  document.addEventListener("click", (event) => {
+    if (!langOptions.hidden && !langPicker.contains(event.target)) {
+      setOpen(false);
+    }
+  });
 }
 
 const SKILL_CATS = ["frontend", "backend", "infra", "soft"];
@@ -902,10 +1171,12 @@ function initTabs() {
   tabs.forEach((tab, i) => {
     tab.addEventListener("click", () => select(tab));
     tab.addEventListener("keydown", (e) => {
+      const step = rootEl.dir === "rtl" ? -1 : 1;
       let next = null;
-      if (e.key === "ArrowLeft") next = tabs[(i + 1) % tabs.length];
+      if (e.key === "ArrowLeft")
+        next = tabs[(i - step + tabs.length) % tabs.length];
       if (e.key === "ArrowRight")
-        next = tabs[(i - 1 + tabs.length) % tabs.length];
+        next = tabs[(i + step + tabs.length) % tabs.length];
       if (e.key === "Home") next = tabs[0];
       if (e.key === "End") next = tabs[tabs.length - 1];
       if (next) {
@@ -923,14 +1194,14 @@ function initEffects() {
   ).matches;
   if (!canHover || prefersReduced) return;
 
-  document.querySelectorAll(".spot, .skill").forEach((card) => {
-    card.addEventListener("pointermove", (e) => {
-      const r = card.getBoundingClientRect();
-      const x = ((e.clientX - r.left) / r.width) * 100;
-      const y = ((e.clientY - r.top) / r.height) * 100;
-      card.style.setProperty("--mx", x.toFixed(2) + "%");
-      card.style.setProperty("--my", y.toFixed(2) + "%");
-    });
+  document.addEventListener("pointermove", (e) => {
+    const card = e.target.closest(".spot, .skill");
+    if (!card) return;
+    const r = card.getBoundingClientRect();
+    const x = ((e.clientX - r.left) / r.width) * 100;
+    const y = ((e.clientY - r.top) / r.height) * 100;
+    card.style.setProperty("--mx", x.toFixed(2) + "%");
+    card.style.setProperty("--my", y.toFixed(2) + "%");
   });
 
   document.querySelectorAll("[data-magnetic]").forEach((btn) => {
@@ -976,23 +1247,7 @@ function refreshIcons() {
 
 function init() {
   initTheme();
-  let savedLang = "fa";
-  try {
-    savedLang = localStorage.getItem("rt-lang") || "fa";
-  } catch (e) {
-  }
-  setLanguage(translations[savedLang] ? savedLang : "fa");
-  if (langBtn) {
-    langBtn.addEventListener("click", () => {
-      const lang = currentLang === "fa" ? "en" : "fa";
-      setLanguage(lang);
-      try {
-        localStorage.setItem("rt-lang", lang);
-      } catch (e) {
-      }
-      initSkillRings();
-    });
-  }
+  initLanguage();
   initNav();
   initReveal();
   initCounters();

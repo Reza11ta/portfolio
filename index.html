@@ -31,12 +31,6 @@
   <body>
     <a class="skip-link" href="#main" data-i18n="skip">پرش به محتوای اصلی</a>
 
-    
-    <div class="bg-grid" aria-hidden="true"></div>
-    <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
-    <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
-
-    
     <svg
       width="0"
       height="0"
@@ -55,10 +49,6 @@
     
     <header class="nav" id="top">
       <div class="container nav-inner">
-        <a href="#top" class="logo" data-i18n-attr="aria-label:nav.logoAria"
-          ><span>RT</span></a
-        >
-
         <nav
           class="nav-links"
           id="navLinks"
@@ -73,15 +63,36 @@
         </nav>
 
         <div class="nav-actions">
-          <button
-            type="button"
-            class="icon-btn lang-btn"
-            id="langBtn"
-            aria-label="Switch language to English"
-            title="Switch language to English"
-          >
-            <span aria-hidden="true">EN</span>
-          </button>
+          <div class="lang-picker" id="langPicker">
+            <button
+              type="button"
+              class="icon-btn lang-btn"
+              id="langBtn"
+              aria-label="انتخاب زبان (فارسی)"
+              aria-expanded="false"
+              aria-controls="langOptions"
+            >
+              <span id="langCode" aria-hidden="true">فا</span>
+            </button>
+            <ul class="lang-options" id="langOptions" hidden>
+              <li>
+                <button
+                  type="button"
+                  lang="fa"
+                  data-code="فا"
+                  aria-current="true"
+                >
+                  فارسی
+                </button>
+              </li>
+              <li>
+                <button type="button" lang="en" data-code="EN">English</button>
+              </li>
+              <li>
+                <button type="button" lang="de" data-code="DE">Deutsch</button>
+              </li>
+            </ul>
+          </div>
           <button
             type="button"
             class="icon-btn theme-btn"
@@ -427,7 +438,7 @@
               ><span data-i18n="projects.groupA"></span>
             </h3>
             <div class="proj-grid">
-              <article class="proj featured spot" data-reveal>
+              <article class="proj spot" data-reveal>
                 <div class="proj-top">
                   <div class="proj-logo">
                     <span class="logo-fallback" aria-hidden="true">PM</span>
@@ -438,10 +449,6 @@
                       onerror="this.classList.add('img-failed')"
                     />
                   </div>
-                  <span
-                    class="proj-flag mono"
-                    data-i18n="projects.featuredFlag"
-                  ></span>
                 </div>
                 <div class="proj-body">
                   <h4 data-i18n="projects.items.persianmenu.title"></h4>
@@ -520,47 +527,6 @@
                   </a>
                 </div>
               </article>
-            </div>
-          </div>
-
-          
-          <div class="proj-group" data-reveal>
-            <h3 class="proj-group-title mono">
-              <span class="pg-dot" aria-hidden="true"></span
-              ><span data-i18n="projects.groupB"></span>
-            </h3>
-            <div class="proj-grid three">
-              <article class="proj spot" data-reveal>
-                <div class="proj-top">
-                  <div class="proj-logo logo-mzclinic">
-                    <span class="logo-fallback" aria-hidden="true">MZ</span>
-                    <img
-                      src="image/projects/mzclinic.webp"
-                      alt=""
-                      loading="lazy"
-                      onerror="this.classList.add('img-failed')"
-                    />
-                  </div>
-                </div>
-                <div class="proj-body">
-                  <h4 data-i18n="projects.items.mzclinic.title"></h4>
-                  <p data-i18n="projects.items.mzclinic.desc"></p>
-                  <p
-                    class="proj-tags mono"
-                    data-i18n="projects.items.mzclinic.tags"
-                  ></p>
-                  <a
-                    class="btn btn-small"
-                    href="https://mzclinic.ir"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <span data-i18n="projects.view"></span>
-                    <i data-lucide="arrow-up-left" aria-hidden="true"></i>
-                    <span class="sr-only" data-i18n="projects.opensNew"></span>
-                  </a>
-                </div>
-              </article>
 
               <article class="proj spot" data-reveal>
                 <div class="proj-top">
@@ -591,6 +557,52 @@
                     <i data-lucide="arrow-up-left" aria-hidden="true"></i>
                     <span class="sr-only" data-i18n="projects.opensNew"></span>
                   </a>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="proj-group" data-reveal>
+            <h3 class="proj-group-title mono">
+              <span class="pg-dot" aria-hidden="true"></span
+              ><span data-i18n="projects.groupB"></span>
+            </h3>
+            <div class="proj-grid">
+              <article class="proj spot" data-reveal>
+                <div class="proj-top">
+                  <div class="proj-logo logo-mzclinic">
+                    <span class="logo-fallback" aria-hidden="true">MZ</span>
+                    <img
+                      src="image/projects/mzclinic.webp"
+                      alt=""
+                      loading="lazy"
+                      onerror="this.classList.add('img-failed')"
+                    />
+                  </div>
+                </div>
+                <div class="proj-body">
+                  <h4 data-i18n="projects.items.mzclinic.title"></h4>
+                  <p data-i18n="projects.items.mzclinic.desc"></p>
+                  <p
+                    class="proj-tags mono"
+                    data-i18n="projects.items.mzclinic.tags"
+                  ></p>
+                  <div class="proj-actions">
+                    <button
+                      type="button"
+                      class="btn btn-small"
+                      disabled
+                      aria-describedby="mzclinicStatus"
+                    >
+                      <span data-i18n="projects.view"></span>
+                      <i data-lucide="lock" aria-hidden="true"></i>
+                    </button>
+                    <small
+                      class="proj-status"
+                      id="mzclinicStatus"
+                      data-i18n="projects.items.mzclinic.status"
+                    ></small>
+                  </div>
                 </div>
               </article>
 
@@ -812,43 +824,25 @@
 
             <a
               class="contact-btn glass spot"
-              href="https://instagram.com/jambrs.ir"
+              href="https://github.com/Reza11ta"
               target="_blank"
               rel="noopener noreferrer"
               data-reveal
             >
-              <span class="cb-icon" aria-hidden="true"
-                ><svg
-                  class="brand-icon instagram-icon"
+              <span class="cb-icon" aria-hidden="true">
+                <svg
+                  class="brand-icon github-icon"
                   viewBox="0 0 24 24"
-                  fill="none"
                 >
-                  <rect
-                    x="3"
-                    y="3"
-                    width="18"
-                    height="18"
-                    rx="5"
-                    stroke="currentColor"
-                    stroke-width="2"
-                  />
-                  <circle
-                    cx="12"
-                    cy="12"
-                    r="4"
-                    stroke="currentColor"
-                    stroke-width="2"
-                  />
-                  <circle
-                    cx="17.5"
-                    cy="6.5"
-                    r="1.25"
+                  <path
                     fill="currentColor"
-                  /></svg
-              ></span>
+                    d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.14.68-3.8-1.33-3.8-1.33-.5-1.3-1.25-1.65-1.25-1.65-1.03-.7.08-.69.08-.69 1.14.08 1.73 1.16 1.73 1.16 1.01 1.72 2.64 1.23 3.28.94.1-.73.4-1.23.72-1.51-2.51-.29-5.15-1.26-5.15-5.59 0-1.24.44-2.24 1.16-3.03-.12-.29-.5-1.44.11-2.99 0 0 .95-.3 3.11 1.16a10.8 10.8 0 0 1 5.66 0c2.16-1.46 3.1-1.16 3.1-1.16.62 1.55.23 2.7.12 2.99.73.79 1.16 1.8 1.16 3.03 0 4.34-2.64 5.3-5.16 5.58.41.35.78 1.04.78 2.09v3.1c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z"
+                  />
+                </svg>
+              </span>
               <span class="cb-text"
-                ><b data-i18n="contact.jambrsIg"></b
-                ><small data-i18n="contact.jambrsIgSub"></small
+                ><b data-i18n="contact.github"></b
+                ><small>@Reza11ta</small
               ></span>
               <i
                 class="cb-arrow"
@@ -857,25 +851,6 @@
               ></i>
             </a>
 
-            <a
-              class="github-mini"
-              href="https://github.com/Reza11ta"
-              target="_blank"
-              rel="noopener noreferrer"
-              data-i18n-attr="aria-label:contact.githubAria"
-              data-reveal
-            >
-              <svg
-                class="brand-icon github-icon"
-                viewBox="0 0 24 24"
-                aria-hidden="true"
-              >
-                <path
-                  fill="currentColor"
-                  d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.14.68-3.8-1.33-3.8-1.33-.5-1.3-1.25-1.65-1.25-1.65-1.03-.7.08-.69.08-.69 1.14.08 1.73 1.16 1.73 1.16 1.01 1.72 2.64 1.23 3.28.94.1-.73.4-1.23.72-1.51-2.51-.29-5.15-1.26-5.15-5.59 0-1.24.44-2.24 1.16-3.03-.12-.29-.5-1.44.11-2.99 0 0 .95-.3 3.11 1.16a10.8 10.8 0 0 1 5.66 0c2.16-1.46 3.1-1.16 3.1-1.16.62 1.55.23 2.7.12 2.99.73.79 1.16 1.8 1.16 3.03 0 4.34-2.64 5.3-5.16 5.58.41.35.78 1.04.78 2.09v3.1c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z"
-                />
-              </svg>
-            </a>
           </div>
 
           <p class="contact-cta" data-reveal>
